@@ -1,5 +1,6 @@
 # Welcome to the swap-OS wiki!
-[[How to use]]
+- [[How to use]]
 
-#### If you want to do it manually instead, here is a written tutorial on how to do that:
+- If you want to do it manually instead of downloading this tool, here is a written tutorial on how to do that:
+
 [[Manual configuration tutorial]]
