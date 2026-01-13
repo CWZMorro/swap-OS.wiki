@@ -1,4 +1,4 @@
-# Welcome to the swap-OS wiki!
+# Welcome to the swap-OS wiki! (this wiki is outdated as of 12Jan2026)
 - [[How to use]]
 - [[Detailed requirements]] for those who wanna know
 
